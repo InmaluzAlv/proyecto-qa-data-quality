@@ -1,0 +1,7 @@
+id_usuario,nombre,email,total_gastado,fecha_registro
+101,Ana Alvarez,ana@email.com,150.50,2026-05-01
+102,Luis Gomez,luis@email.com,85.00,2026-05-02
+103,Maria Perez,,200.00,2026-05-03
+104,Carlos Ruiz,carlos@email.com,-45.00,2026-05-04
+101,Ana Alvarez,ana@email.com,150.50,2026-05-01
+105,Juan Lopez,juan@email.com,0.00,NOT_A_DATE
